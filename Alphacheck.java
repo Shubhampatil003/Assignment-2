@@ -1,0 +1,27 @@
+import java.util.Scanner;
+	public class CaseChange{
+	public static void main(String[] args){
+	int ch;
+	
+	Scanner sc=new Scanner(System.in);
+	System.out.println("Enter the Character:");
+	ch=sc.next().charAt(0);
+	
+	if(ch>=97 && ch<=122)
+	{
+	   System.out.println("Entered Character is a LowerCase Alphabet!");
+	}
+        else if(ch>=65 && ch<=90)
+	{
+	   System.out.println("Entered Character is a UpperCase Alphabet!");
+	}
+	else if(ch>=48 && ch<=58)
+	{
+	   System.out.println("Entered Character is a Digit!"); 
+	}
+
+	
+
+
+	}
+}
